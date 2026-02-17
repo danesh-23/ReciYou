@@ -1,0 +1,8 @@
+[
+      {
+        "id": "not-a-uuid",
+        "title": 12345,
+        "servings": "should be a number",
+        "ingredients": "not an array"
+      }
+]

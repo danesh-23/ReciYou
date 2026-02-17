@@ -1,0 +1,122 @@
+[
+  {
+    "id": "post-001",
+    "author": {
+      "id": "user-001",
+      "display_name": "Sarah Chen",
+      "avatar_url": "https://i.pravatar.cc/150?img=47",
+      "is_verified": false
+    },
+    "recipe": {
+      "id": "recipe-001",
+      "title": "Classic Spaghetti Carbonara",
+      "thumbnail_url": "https://images.unsplash.com/photo-1612874742237-6526221588e3?w=400",
+      "total_time": 25,
+      "difficulty": "easy",
+      "dietary_attributes": ["vegetarian"]
+    },
+    "caption": "Made this carbonara last night and it was absolutely perfect 🍝 The key is to take the pan off the heat before adding the egg mixture!",
+    "image_url": "https://images.unsplash.com/photo-1612874742237-6526221588e3?w=800",
+    "posted_at": "2026-02-17T10:30:00Z",
+    "likes": 142,
+    "comment_count": 18,
+    "is_liked": false,
+    "tags": ["pasta", "italian", "weeknight"]
+  },
+  {
+    "id": "post-002",
+    "author": {
+      "id": "user-002",
+      "display_name": "Chef Marco Rossi",
+      "avatar_url": "https://i.pravatar.cc/150?img=12",
+      "is_verified": true
+    },
+    "recipe": {
+      "id": "recipe-002",
+      "title": "Vegan Buddha Bowl",
+      "thumbnail_url": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400",
+      "total_time": 35,
+      "difficulty": "medium",
+      "dietary_attributes": ["vegan", "glutenFree"]
+    },
+    "caption": "Plant-based never looked this good 🌱 Roasted chickpeas are the star of the show here.",
+    "image_url": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=800",
+    "posted_at": "2026-02-17T08:15:00Z",
+    "likes": 89,
+    "comment_count": 12,
+    "is_liked": true,
+    "tags": ["vegan", "healthy", "bowls"]
+  },
+  {
+    "id": "post-003",
+    "author": {
+      "id": "user-003",
+      "display_name": "Priya Sharma",
+      "avatar_url": "https://i.pravatar.cc/150?img=32",
+      "is_verified": false
+    },
+    "recipe": {
+      "id": "recipe-003",
+      "title": "Butter Chicken",
+      "thumbnail_url": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=400",
+      "total_time": 45,
+      "difficulty": "medium",
+      "dietary_attributes": []
+    },
+    "caption": "Sunday dinner sorted ✅ This recipe has been in my family for three generations.",
+    "image_url": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=800",
+    "posted_at": "2026-02-16T18:00:00Z",
+    "likes": 234,
+    "comment_count": 41,
+    "is_liked": false,
+    "tags": ["indian", "curry", "family"]
+  },
+  {
+    "id": "post-004",
+    "author": {
+      "id": "user-004",
+      "display_name": "James Park",
+      "avatar_url": "https://i.pravatar.cc/150?img=68",
+      "is_verified": false
+    },
+    "recipe": {
+      "id": "recipe-004",
+      "title": "Avocado Toast with Poached Eggs",
+      "thumbnail_url": "https://images.unsplash.com/photo-1525351484163-7529414344d8?w=400",
+      "total_time": 15,
+      "difficulty": "easy",
+      "dietary_attributes": ["vegetarian"]
+    },
+    "caption": "Weekday breakfast game 🥑 Finally nailed the perfect poached egg after way too many attempts.",
+    "image_url": "https://images.unsplash.com/photo-1525351484163-7529414344d8?w=800",
+    "posted_at": "2026-02-16T07:30:00Z",
+    "likes": 67,
+    "comment_count": 9,
+    "is_liked": false,
+    "tags": ["breakfast", "avocado", "quickeats"]
+  },
+  {
+    "id": "post-005",
+    "author": {
+      "id": "user-002",
+      "display_name": "Chef Marco Rossi",
+      "avatar_url": "https://i.pravatar.cc/150?img=12",
+      "is_verified": true
+    },
+    "recipe": {
+      "id": "recipe-005",
+      "title": "Chocolate Lava Cake",
+      "thumbnail_url": "https://images.unsplash.com/photo-1517427677506-ade074eb1432?w=400",
+      "total_time": 20,
+      "difficulty": "hard",
+      "dietary_attributes": ["vegetarian"]
+    },
+    "caption": "Date night dessert sorted 🍫 The key is 12 minutes exactly in the oven - set a timer!",
+    "image_url": "https://images.unsplash.com/photo-1517427677506-ade074eb1432?w=800",
+    "posted_at": "2026-02-15T20:00:00Z",
+    "likes": 318,
+    "comment_count": 55,
+    "is_liked": true,
+    "tags": ["dessert", "chocolate", "datenight"]
+  }
+]

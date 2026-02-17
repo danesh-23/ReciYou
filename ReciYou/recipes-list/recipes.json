@@ -1,0 +1,901 @@
+[
+    {
+        "id": "550e8400-e29b-41d4-a716-446655440001",
+        "title": "Classic Margherita Pizza",
+        "description": "A timeless Italian pizza with fresh tomatoes, mozzarella, and basil. Simple ingredients create an extraordinary flavor.",
+        "servings": 4,
+        "prepTime": 20,
+        "cookTime": 15,
+        "imageURL": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=800&q=80",
+        "ingredients": [
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440101",
+                "name": "pizza dough",
+                "amount": "1",
+                "unit": "lb"
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440102",
+                "name": "tomato sauce",
+                "amount": "1",
+                "unit": "cup"
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440103",
+                "name": "fresh mozzarella",
+                "amount": "8",
+                "unit": "oz"
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440104",
+                "name": "fresh basil",
+                "amount": "1",
+                "unit": "handful"
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440105",
+                "name": "olive oil",
+                "amount": "2",
+                "unit": "tbsp"
+            }
+        ],
+        "instructions": [
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440201",
+                "step": 1,
+                "text": "Preheat your oven to 475°F (245°C). If you have a pizza stone, place it in the oven to heat."
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440202",
+                "step": 2,
+                "text": "On a lightly floured surface, roll out the pizza dough into a 12-inch circle."
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440203",
+                "step": 3,
+                "text": "Transfer the dough to a pizza peel or baking sheet lined with parchment paper."
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440204",
+                "step": 4,
+                "text": "Spread tomato sauce evenly over the dough, leaving a 1-inch border for the crust."
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440205",
+                "step": 5,
+                "text": "Tear the mozzarella into small pieces and distribute evenly over the sauce."
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440206",
+                "step": 6,
+                "text": "Drizzle with olive oil and bake for 12-15 minutes until the crust is golden and cheese is bubbling."
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440207",
+                "step": 7,
+                "text": "Remove from oven, top with fresh basil leaves, and serve immediately."
+            }
+        ],
+        "dietaryAttributes": ["vegetarian"]
+    },
+    {
+        "id": "550e8400-e29b-41d4-a716-446655440002",
+        "title": "Chickpea Buddha Bowl",
+        "description": "A nutritious and colorful vegan bowl packed with roasted chickpeas, quinoa, and fresh vegetables. Perfect for meal prep!",
+        "servings": 2,
+        "prepTime": 15,
+        "cookTime": 25,
+        "imageURL": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=800&q=80",
+        "ingredients": [
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440301",
+                "name": "chickpeas",
+                "amount": "1",
+                "unit": "can"
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440302",
+                "name": "quinoa",
+                "amount": "1",
+                "unit": "cup"
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440303",
+                "name": "kale",
+                "amount": "2",
+                "unit": "cups"
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440304",
+                "name": "sweet potato",
+                "amount": "1",
+                "unit": "medium"
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440305",
+                "name": "tahini",
+                "amount": "3",
+                "unit": "tbsp"
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440306",
+                "name": "lemon juice",
+                "amount": "2",
+                "unit": "tbsp"
+            }
+        ],
+        "instructions": [
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440401",
+                "step": 1,
+                "text": "Preheat oven to 400°F. Drain and rinse chickpeas, pat dry thoroughly."
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440402",
+                "step": 2,
+                "text": "Cook quinoa according to package directions. Typically 1 cup quinoa to 2 cups water."
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440403",
+                "step": 3,
+                "text": "Cube sweet potato and toss with chickpeas, olive oil, and your favorite spices (cumin, paprika work great)."
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440404",
+                "step": 4,
+                "text": "Roast chickpeas and sweet potato for 20-25 minutes until crispy and golden."
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440405",
+                "step": 5,
+                "text": "Massage kale with a bit of lemon juice to soften, then sauté for 2-3 minutes."
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440406",
+                "step": 6,
+                "text": "Assemble bowls with quinoa base, add kale, chickpeas, and sweet potato."
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440407",
+                "step": 7,
+                "text": "Whisk tahini with lemon juice and water to create a drizzle, then pour over bowl."
+            }
+        ],
+        "dietaryAttributes": ["vegan", "vegetarian", "gluten_free"]
+    },
+    {
+        "id": "550e8400-e29b-41d4-a716-446655440003",
+        "title": "Garlic Butter Shrimp Pasta",
+        "description": "Quick and elegant pasta dish with succulent shrimp in a garlic butter sauce. Restaurant-quality in under 30 minutes.",
+        "servings": 3,
+        "prepTime": 10,
+        "cookTime": 15,
+        "imageURL": "https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=800&q=80",
+        "ingredients": [
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440501",
+                "name": "linguine pasta",
+                "amount": "12",
+                "unit": "oz"
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440502",
+                "name": "large shrimp",
+                "amount": "1",
+                "unit": "lb"
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440503",
+                "name": "garlic cloves",
+                "amount": "6",
+                "unit": null
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440504",
+                "name": "butter",
+                "amount": "4",
+                "unit": "tbsp"
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440505",
+                "name": "white wine",
+                "amount": "1/2",
+                "unit": "cup"
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440506",
+                "name": "parsley",
+                "amount": "1/4",
+                "unit": "cup"
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440507",
+                "name": "red pepper flakes",
+                "amount": "1",
+                "unit": "tsp"
+            }
+        ],
+        "instructions": [
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440601",
+                "step": 1,
+                "text": "Bring a large pot of salted water to boil. Cook linguine according to package instructions."
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440602",
+                "step": 2,
+                "text": "While pasta cooks, peel and devein shrimp. Pat dry and season with salt and pepper."
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440603",
+                "step": 3,
+                "text": "Mince garlic cloves and chop parsley."
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440604",
+                "step": 4,
+                "text": "In a large skillet, melt butter over medium-high heat. Add garlic and red pepper flakes, cook for 30 seconds."
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440605",
+                "step": 5,
+                "text": "Add shrimp to the skillet and cook for 2-3 minutes per side until pink and opaque."
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440606",
+                "step": 6,
+                "text": "Pour in white wine and let it reduce by half, about 2 minutes."
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440607",
+                "step": 7,
+                "text": "Drain pasta and add to the skillet. Toss to coat with sauce, then sprinkle with parsley and serve."
+            }
+        ],
+        "dietaryAttributes": []
+    },
+    {
+        "id": "550e8400-e29b-41d4-a716-446655440004",
+        "title": "Chicken Tikka Masala",
+        "description": "Aromatic Indian curry with tender chicken in a creamy tomato-based sauce. Serve with basmati rice or naan bread.",
+        "servings": 6,
+        "prepTime": 20,
+        "cookTime": 30,
+        "imageURL": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=800&q=80",
+        "ingredients": [
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440701",
+                "name": "chicken breast",
+                "amount": "2",
+                "unit": "lbs"
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440702",
+                "name": "plain yogurt",
+                "amount": "1",
+                "unit": "cup"
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440703",
+                "name": "garam masala",
+                "amount": "2",
+                "unit": "tbsp"
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440704",
+                "name": "tomato sauce",
+                "amount": "2",
+                "unit": "cups"
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440705",
+                "name": "heavy cream",
+                "amount": "1",
+                "unit": "cup"
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440706",
+                "name": "onion",
+                "amount": "1",
+                "unit": "large"
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440707",
+                "name": "ginger",
+                "amount": "2",
+                "unit": "tbsp"
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440708",
+                "name": "garlic",
+                "amount": "4",
+                "unit": "cloves"
+            }
+        ],
+        "instructions": [
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440801",
+                "step": 1,
+                "text": "Cut chicken into bite-sized pieces. Marinate in yogurt and half the garam masala for at least 30 minutes."
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440802",
+                "step": 2,
+                "text": "Finely chop onion, mince garlic and ginger."
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440803",
+                "step": 3,
+                "text": "Heat oil in a large pan and cook marinated chicken until browned. Remove and set aside."
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440804",
+                "step": 4,
+                "text": "In the same pan, sauté onion until golden. Add garlic and ginger, cook for 1 minute."
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440805",
+                "step": 5,
+                "text": "Add remaining garam masala and tomato sauce. Simmer for 10 minutes."
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440806",
+                "step": 6,
+                "text": "Return chicken to pan, stir in heavy cream, and simmer for another 10 minutes."
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440807",
+                "step": 7,
+                "text": "Garnish with fresh cilantro and serve hot with rice or naan."
+            }
+        ],
+        "dietaryAttributes": ["gluten_free"]
+    },
+    {
+        "id": "550e8400-e29b-41d4-a716-446655440005",
+        "title": "Avocado Toast with Poached Egg",
+        "description": "Simple yet sophisticated breakfast or brunch dish. Creamy avocado on crispy toast topped with a perfectly poached egg.",
+        "servings": 1,
+        "prepTime": 5,
+        "cookTime": 5,
+        "imageURL": "https://images.unsplash.com/photo-1541519227354-08fa5d50c44d?w=800&q=80",
+        "ingredients": [
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440901",
+                "name": "sourdough bread",
+                "amount": "2",
+                "unit": "slices"
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440902",
+                "name": "ripe avocado",
+                "amount": "1",
+                "unit": null
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440903",
+                "name": "eggs",
+                "amount": "2",
+                "unit": null
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440904",
+                "name": "lemon juice",
+                "amount": "1",
+                "unit": "tsp"
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440905",
+                "name": "red pepper flakes",
+                "amount": "1",
+                "unit": "pinch"
+            }
+        ],
+        "instructions": [
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441001",
+                "step": 1,
+                "text": "Toast the sourdough bread until golden and crispy."
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441002",
+                "step": 2,
+                "text": "While bread is toasting, bring a pot of water to a gentle simmer with a splash of vinegar."
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441003",
+                "step": 3,
+                "text": "Mash avocado with lemon juice, salt, and pepper in a bowl."
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441004",
+                "step": 4,
+                "text": "Crack eggs into small bowls. Create a gentle whirlpool in the water and slide eggs in one at a time."
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441005",
+                "step": 5,
+                "text": "Poach eggs for 3-4 minutes until whites are set but yolks are still runny."
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441006",
+                "step": 6,
+                "text": "Spread mashed avocado on toasted bread. Top with poached eggs."
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441007",
+                "step": 7,
+                "text": "Season with salt, pepper, and red pepper flakes. Serve immediately."
+            }
+        ],
+        "dietaryAttributes": ["vegetarian"]
+    },
+    {
+        "id": "550e8400-e29b-41d4-a716-446655440006",
+        "title": "Thai Green Curry",
+        "description": "Fragrant and spicy Thai curry with vegetables and your choice of protein. Adjust the heat level to your preference.",
+        "servings": 4,
+        "prepTime": 15,
+        "cookTime": 20,
+        "imageURL": "https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?w=800&q=80",
+        "ingredients": [
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441101",
+                "name": "green curry paste",
+                "amount": "3",
+                "unit": "tbsp"
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441102",
+                "name": "coconut milk",
+                "amount": "2",
+                "unit": "cans"
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441103",
+                "name": "bamboo shoots",
+                "amount": "1",
+                "unit": "can"
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441104",
+                "name": "bell peppers",
+                "amount": "2",
+                "unit": null
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441105",
+                "name": "tofu",
+                "amount": "14",
+                "unit": "oz"
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441106",
+                "name": "thai basil",
+                "amount": "1",
+                "unit": "cup"
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441107",
+                "name": "fish sauce",
+                "amount": "2",
+                "unit": "tbsp"
+            }
+        ],
+        "instructions": [
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441201",
+                "step": 1,
+                "text": "Press tofu to remove excess moisture, then cut into cubes."
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441202",
+                "step": 2,
+                "text": "Slice bell peppers into strips and drain bamboo shoots."
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441203",
+                "step": 3,
+                "text": "Heat a large pan or wok over medium heat. Add curry paste and cook for 1 minute until fragrant."
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441204",
+                "step": 4,
+                "text": "Pour in coconut milk and bring to a simmer."
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441205",
+                "step": 5,
+                "text": "Add tofu, bell peppers, and bamboo shoots. Simmer for 10 minutes."
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441206",
+                "step": 6,
+                "text": "Stir in fish sauce and adjust seasoning with more curry paste if desired."
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441207",
+                "step": 7,
+                "text": "Remove from heat, stir in Thai basil, and serve over jasmine rice."
+            }
+        ],
+        "dietaryAttributes": ["vegetarian", "gluten_free"]
+    },
+    {
+        "id": "550e8400-e29b-41d4-a716-446655440007",
+        "title": "Beef Tacos",
+        "description": "Classic Mexican street tacos with seasoned ground beef, fresh toppings, and your favorite salsa. Quick weeknight dinner!",
+        "servings": 4,
+        "prepTime": 10,
+        "cookTime": 15,
+        "imageURL": "https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?w=800&q=80",
+        "ingredients": [
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441301",
+                "name": "ground beef",
+                "amount": "1",
+                "unit": "lb"
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441302",
+                "name": "taco seasoning",
+                "amount": "2",
+                "unit": "tbsp"
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441303",
+                "name": "corn tortillas",
+                "amount": "12",
+                "unit": null
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441304",
+                "name": "lettuce",
+                "amount": "2",
+                "unit": "cups"
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441305",
+                "name": "tomato",
+                "amount": "2",
+                "unit": null
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441306",
+                "name": "cheddar cheese",
+                "amount": "1",
+                "unit": "cup"
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441307",
+                "name": "sour cream",
+                "amount": "1/2",
+                "unit": "cup"
+            }
+        ],
+        "instructions": [
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441401",
+                "step": 1,
+                "text": "Brown ground beef in a large skillet over medium-high heat, breaking it up as it cooks."
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441402",
+                "step": 2,
+                "text": "Drain excess fat and add taco seasoning with 1/4 cup water. Simmer for 5 minutes."
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441403",
+                "step": 3,
+                "text": "While beef cooks, shred lettuce, dice tomatoes, and grate cheese."
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441404",
+                "step": 4,
+                "text": "Warm tortillas in a dry skillet or directly over a gas flame for a few seconds per side."
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441405",
+                "step": 5,
+                "text": "Assemble tacos by placing beef in tortillas and topping with lettuce, tomatoes, cheese, and sour cream."
+            }
+        ],
+        "dietaryAttributes": ["gluten_free"]
+    },
+    {
+        "id": "550e8400-e29b-41d4-a716-446655440008",
+        "title": "Mediterranean Quinoa Salad",
+        "description": "Fresh and healthy salad with quinoa, cucumbers, tomatoes, feta, and a lemon vinaigrette. Perfect for lunch or meal prep.",
+        "servings": 6,
+        "prepTime": 15,
+        "cookTime": 15,
+        "imageURL": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=800&q=80",
+        "ingredients": [
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441501",
+                "name": "quinoa",
+                "amount": "2",
+                "unit": "cups"
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441502",
+                "name": "cucumber",
+                "amount": "1",
+                "unit": "large"
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441503",
+                "name": "cherry tomatoes",
+                "amount": "2",
+                "unit": "cups"
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441504",
+                "name": "feta cheese",
+                "amount": "1",
+                "unit": "cup"
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441505",
+                "name": "kalamata olives",
+                "amount": "1/2",
+                "unit": "cup"
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441506",
+                "name": "red onion",
+                "amount": "1/2",
+                "unit": null
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441507",
+                "name": "lemon juice",
+                "amount": "1/4",
+                "unit": "cup"
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441508",
+                "name": "olive oil",
+                "amount": "1/3",
+                "unit": "cup"
+            }
+        ],
+        "instructions": [
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441601",
+                "step": 1,
+                "text": "Cook quinoa according to package directions, then let it cool completely."
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441602",
+                "step": 2,
+                "text": "Dice cucumber, halve cherry tomatoes, and finely chop red onion."
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441603",
+                "step": 3,
+                "text": "Crumble feta cheese and slice kalamata olives."
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441604",
+                "step": 4,
+                "text": "In a large bowl, combine cooled quinoa with all chopped vegetables, feta, and olives."
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441605",
+                "step": 5,
+                "text": "Whisk together lemon juice, olive oil, salt, pepper, and dried oregano."
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441606",
+                "step": 6,
+                "text": "Pour dressing over salad and toss well to combine."
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441607",
+                "step": 7,
+                "text": "Chill for at least 30 minutes before serving to allow flavors to meld."
+            }
+        ],
+        "dietaryAttributes": ["vegetarian", "gluten_free"]
+    },
+    {
+        "id": "550e8400-e29b-41d4-a716-446655440009",
+        "title": "Chocolate Chip Cookies",
+        "description": "Classic homemade chocolate chip cookies with crispy edges and chewy centers. The ultimate comfort dessert!",
+        "servings": 24,
+        "prepTime": 15,
+        "cookTime": 12,
+        "imageURL": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=800&q=80",
+        "ingredients": [
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441701",
+                "name": "all-purpose flour",
+                "amount": "2 1/4",
+                "unit": "cups"
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441702",
+                "name": "butter",
+                "amount": "1",
+                "unit": "cup"
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441703",
+                "name": "granulated sugar",
+                "amount": "3/4",
+                "unit": "cup"
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441704",
+                "name": "brown sugar",
+                "amount": "3/4",
+                "unit": "cup"
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441705",
+                "name": "eggs",
+                "amount": "2",
+                "unit": null
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441706",
+                "name": "vanilla extract",
+                "amount": "2",
+                "unit": "tsp"
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441707",
+                "name": "baking soda",
+                "amount": "1",
+                "unit": "tsp"
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441708",
+                "name": "chocolate chips",
+                "amount": "2",
+                "unit": "cups"
+            }
+        ],
+        "instructions": [
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441801",
+                "step": 1,
+                "text": "Preheat oven to 375°F. Line baking sheets with parchment paper."
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441802",
+                "step": 2,
+                "text": "In a large bowl, cream together softened butter, granulated sugar, and brown sugar until fluffy."
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441803",
+                "step": 3,
+                "text": "Beat in eggs one at a time, then stir in vanilla extract."
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441804",
+                "step": 4,
+                "text": "In a separate bowl, whisk together flour, baking soda, and salt."
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441805",
+                "step": 5,
+                "text": "Gradually blend dry ingredients into the butter mixture."
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441806",
+                "step": 6,
+                "text": "Fold in chocolate chips until evenly distributed."
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441807",
+                "step": 7,
+                "text": "Drop rounded tablespoons of dough onto baking sheets, spacing 2 inches apart."
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441808",
+                "step": 8,
+                "text": "Bake for 10-12 minutes until edges are golden. Cool on baking sheet for 2 minutes before transferring."
+            }
+        ],
+        "dietaryAttributes": ["vegetarian"]
+    },
+    {
+        "id": "550e8400-e29b-41d4-a716-446655440010",
+        "title": "Lentil Soup",
+        "description": "Hearty and nutritious vegan soup packed with protein and vegetables. Perfect for cold days and freezer-friendly!",
+        "servings": 8,
+        "prepTime": 10,
+        "cookTime": 45,
+        "imageURL": "https://images.unsplash.com/photo-1547592166-23ac45744acd?w=800&q=80",
+        "ingredients": [
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441901",
+                "name": "green or brown lentils",
+                "amount": "2",
+                "unit": "cups"
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441902",
+                "name": "carrots",
+                "amount": "3",
+                "unit": null
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441903",
+                "name": "celery stalks",
+                "amount": "3",
+                "unit": null
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441904",
+                "name": "onion",
+                "amount": "1",
+                "unit": "large"
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441905",
+                "name": "garlic",
+                "amount": "4",
+                "unit": "cloves"
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441906",
+                "name": "vegetable broth",
+                "amount": "8",
+                "unit": "cups"
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441907",
+                "name": "cumin",
+                "amount": "1",
+                "unit": "tsp"
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655441908",
+                "name": "bay leaves",
+                "amount": "2",
+                "unit": null
+            }
+        ],
+        "instructions": [
+            {
+                "id": "550e8400-e29b-41d4-a716-446655442001",
+                "step": 1,
+                "text": "Rinse lentils and pick through to remove any debris."
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655442002",
+                "step": 2,
+                "text": "Dice carrots, celery, and onion. Mince garlic."
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655442003",
+                "step": 3,
+                "text": "Heat olive oil in a large pot over medium heat. Sauté onion, carrots, and celery for 5 minutes."
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655442004",
+                "step": 4,
+                "text": "Add garlic and cumin, cook for 1 minute until fragrant."
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655442005",
+                "step": 5,
+                "text": "Add lentils, vegetable broth, and bay leaves. Bring to a boil."
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655442006",
+                "step": 6,
+                "text": "Reduce heat and simmer uncovered for 40-45 minutes until lentils are tender."
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655442007",
+                "step": 7,
+                "text": "Remove bay leaves, season with salt and pepper. For a creamier texture, partially blend with an immersion blender."
+            }
+        ],
+        "dietaryAttributes": ["vegan", "vegetarian", "gluten_free", "dairy_free"]
+    }
+]

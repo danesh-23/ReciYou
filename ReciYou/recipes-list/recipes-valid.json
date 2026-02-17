@@ -1,0 +1,128 @@
+[
+    {
+        "id": "550E8400-E29B-41D4-A716-446655440001",
+        "title": "Classic Spaghetti Carbonara",
+        "description": "Traditional Italian pasta dish with eggs, cheese, and pancetta. Simple yet incredibly flavorful.",
+        "servings": 4,
+        "prepTime": 10,
+        "cookTime": 15,
+        "imageURL": "https://example.com/carbonara.jpg",
+        "ingredients": [
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440101",
+                "name": "spaghetti",
+                "amount": "400",
+                "unit": "g"
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440102",
+                "name": "eggs",
+                "amount": "4",
+                "unit": null
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440103",
+                "name": "parmesan cheese",
+                "amount": "100",
+                "unit": "g"
+            }
+        ],
+        "instructions": [
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440201",
+                "step": 1,
+                "text": "Cook pasta according to package directions"
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440202",
+                "step": 2,
+                "text": "Mix eggs and cheese in a bowl"
+            }
+        ],
+        "dietaryAttributes": ["vegetarian"]
+    },
+    {
+        "id": "550E8400-E29B-41D4-A716-446655440002",
+        "title": "Vegan Buddha Bowl",
+        "description": "A nutritious and colorful vegan bowl packed with roasted chickpeas, quinoa, and fresh vegetables.",
+        "servings": 2,
+        "prepTime": 15,
+        "cookTime": 20,
+        "imageURL": "https://example.com/buddha-bowl.jpg",
+        "ingredients": [
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440301",
+                "name": "quinoa",
+                "amount": "200",
+                "unit": "g"
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440302",
+                "name": "chickpeas",
+                "amount": "1",
+                "unit": "can"
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440303",
+                "name": "kale",
+                "amount": "100",
+                "unit": "g"
+            }
+        ],
+        "instructions": [
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440401",
+                "step": 1,
+                "text": "Cook quinoa according to package directions"
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440402",
+                "step": 2,
+                "text": "Roast chickpeas at 200°C for 20 minutes"
+            }
+        ],
+        "dietaryAttributes": ["vegan", "vegetarian", "gluten_free"]
+    },
+    {
+        "id": "550E8400-E29B-41D4-A716-446655440003",
+        "title": "Mediterranean Pasta Salad",
+        "description": "Fresh and healthy pasta salad with Mediterranean flavors. Perfect for lunch or meal prep.",
+        "servings": 6,
+        "prepTime": 20,
+        "cookTime": 10,
+        "imageURL": "https://example.com/pasta-salad.jpg",
+        "ingredients": [
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440501",
+                "name": "pasta",
+                "amount": "500",
+                "unit": "g"
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440502",
+                "name": "cherry tomatoes",
+                "amount": "200",
+                "unit": "g"
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440503",
+                "name": "olives",
+                "amount": "100",
+                "unit": "g"
+            }
+        ],
+        "instructions": [
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440601",
+                "step": 1,
+                "text": "Cook pasta and let it cool"
+            },
+            {
+                "id": "550e8400-e29b-41d4-a716-446655440602",
+                "step": 2,
+                "text": "Mix with salad ingredients"
+            }
+        ],
+        "dietaryAttributes": ["vegan", "vegetarian"]
+    }
+]
