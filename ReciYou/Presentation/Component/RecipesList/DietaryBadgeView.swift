@@ -16,16 +16,16 @@ struct DietaryBadgeView: View {
         case small, regular
 
         var font: Font {
-            switch self {
-            case .small: return .caption2
-            case .regular: return .caption
+            return switch self {
+            case .small: .caption2
+            case .regular: .caption
             }
         }
 
         var iconSize: CGFloat {
-            switch self {
-            case .small: return 10
-            case .regular: return 12
+            return switch self {
+            case .small: 10
+            case .regular: 12
             }
         }
     }
@@ -48,12 +48,28 @@ struct DietaryBadgeView: View {
     }
 
     private var badgeColor: Color {
-        switch attribute {
-        case .vegetarian, .vegan: return .green
-        case .glutenFree: return .orange
-        case .dairyFree: return .blue
-        case .nutFree: return .brown
-        case .lowCarb, .keto, .paleo: return .purple
+        return switch attribute {
+        case .vegetarian, .vegan: .green
+        case .glutenFree: .orange
+        case .dairyFree: .blue
+        case .nutFree: .brown
+        case .lowCarb, .keto, .paleo: .purple
         }
     }
+}
+
+#Preview("Blue Regular size") {
+    DietaryBadgeView(attribute: .dairyFree, size: .regular)
+}
+
+#Preview("Blue Small size") {
+    DietaryBadgeView(attribute: .dairyFree, size: .regular)
+}
+
+#Preview("Green Regular size") {
+    DietaryBadgeView(attribute: .vegetarian, size: .regular)
+}
+
+#Preview("Green Small size") {
+    DietaryBadgeView(attribute: .vegetarian, size: .regular)
 }

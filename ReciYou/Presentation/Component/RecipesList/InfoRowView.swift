@@ -25,3 +25,7 @@ struct InfoRowView: View {
         .padding(.vertical, 4)
     }
 }
+
+#Preview {
+    InfoRowView(label: "Info label", value: "Now, gimme its value")
+}

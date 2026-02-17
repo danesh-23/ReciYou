@@ -1,5 +1,5 @@
 //
-//  FeedPostCard.swift
+//  FeedPostCardView.swift
 //  ReciYou
 //
 //  Created by Danesh Rajasolan on 2026-02-17.
@@ -9,7 +9,7 @@ import SwiftUI
 
 // MARK: - FeedPostCard
 
-struct FeedPostCard: View {
+struct FeedPostCardView: View {
     let post: FeedPost
     var onAuthorTapped: ((FeedAuthor) -> Void)? = nil
     var onRecipeTapped: ((FeedRecipeSummary) -> Void)? = nil
@@ -145,8 +145,8 @@ struct FeedPostCard: View {
 #Preview {
     ScrollView {
         VStack(spacing: 16) {
-            FeedPostCard(post: .mock)
-            FeedPostCard(post: .mockVegan)
+            FeedPostCardView(post: .mock)
+            FeedPostCardView(post: .mockVegan)
         }
         .padding()
     }

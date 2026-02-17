@@ -43,3 +43,7 @@ struct AuthorAvatarView: View {
             }
     }
 }
+
+#Preview {
+    AuthorAvatarView(author: .mockChef)
+}

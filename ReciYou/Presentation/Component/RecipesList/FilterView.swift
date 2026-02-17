@@ -220,25 +220,3 @@ struct FilterView: View {
         dismiss()
     }
 }
-
-// MARK: - Previews
-
-//#Preview("Filter View") {
-//    FilterView(
-//        viewModel: RecipeListViewModel(
-//            repository: MockRecipesListRepository()
-//        )
-//    )
-//}
-//
-//#Preview("Filter View with Active Filters") {
-//    FilterView(
-//        viewModel: {
-//            let vm = RecipeListViewModel(repository: MockRecipesListRepository())
-//            vm.searchCriteria.dietaryFilters = [.vegetarian, .glutenFree]
-//            vm.searchCriteria.includedIngredients = ["tomato", "basil"]
-//            vm.searchCriteria.excludedIngredients = ["nuts"]
-//            return vm
-//        }()
-//    )
-//}

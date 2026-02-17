@@ -1,5 +1,5 @@
 //
-//  FeedEndpoint.swift
+//  RecipesFeedEndpoint.swift
 //  ReciYou
 //
 //  Created by Danesh Rajasolan on 2026-02-17.

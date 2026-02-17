@@ -19,28 +19,28 @@ enum DietaryAttribute: String, Codable, Hashable, CaseIterable, Sendable {
     case paleo
 
     var displayName: String {
-        switch self {
-        case .vegetarian: return "Vegetarian"
-        case .vegan: return "Vegan"
-        case .glutenFree: return "Gluten-Free"
-        case .dairyFree: return "Dairy-Free"
-        case .nutFree: return "Nut-Free"
-        case .lowCarb: return "Low-Carb"
-        case .keto: return "Keto"
-        case .paleo: return "Paleo"
+        return switch self {
+        case .vegetarian: "Vegetarian"
+        case .vegan: "Vegan"
+        case .glutenFree: "Gluten-Free"
+        case .dairyFree: "Dairy-Free"
+        case .nutFree: "Nut-Free"
+        case .lowCarb: "Low-Carb"
+        case .keto: "Keto"
+        case .paleo: "Paleo"
         }
     }
 
     var icon: String {
-        switch self {
-        case .vegetarian: return "leaf.fill"
-        case .vegan: return "leaf.circle.fill"
-        case .glutenFree: return "g.circle.fill"
-        case .dairyFree: return "d.circle.fill"
-        case .nutFree: return "n.circle.fill"
-        case .lowCarb: return "chart.line.downtrend.xyaxis"
-        case .keto: return "k.circle.fill"
-        case .paleo: return "p.circle.fill"
+        return switch self {
+        case .vegetarian: "leaf.fill"
+        case .vegan: "leaf.circle.fill"
+        case .glutenFree: "g.circle.fill"
+        case .dairyFree: "d.circle.fill"
+        case .nutFree: "n.circle.fill"
+        case .lowCarb: "chart.line.downtrend.xyaxis"
+        case .keto: "k.circle.fill"
+        case .paleo: "p.circle.fill"
         }
     }
 }

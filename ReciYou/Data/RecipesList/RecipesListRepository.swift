@@ -28,15 +28,11 @@ enum RepositoryError: LocalizedError {
     case networkError(Error)
 
     var errorDescription: String? {
-        switch self {
-        case .fileNotFound(let filename):
-            return "Could not find data file: \(filename)"
-        case .decodingFailed(let error):
-            return "Failed to decode data: \(error.localizedDescription)"
-        case .invalidData:
-            return "The data format is invalid"
-        case .networkError(let error):
-            return "Network error: \(error.localizedDescription)"
+        return switch self {
+        case let .fileNotFound(filename): "Could not find data file: \(filename)"
+        case let .decodingFailed(error): "Failed to decode data: \(error.localizedDescription)"
+        case .invalidData: "The data format is invalid"
+        case let .networkError(error): "Network error: \(error.localizedDescription)"
         }
     }
 }

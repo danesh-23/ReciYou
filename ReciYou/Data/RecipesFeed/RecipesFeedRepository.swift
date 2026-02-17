@@ -31,17 +31,12 @@ enum RecipesFeedRepositoryError: LocalizedError {
     case noMorePages
 
     var errorDescription: String? {
-        switch self {
-        case .fileNotFound(let filename):
-            return "Could not find feed data file: \(filename)"
-        case .decodingFailed(let error):
-            return "Failed to decode feed data: \(error.localizedDescription)"
-        case .networkError(let error):
-            return "Network error: \(error.localizedDescription)"
-        case .invalidData:
-            return "The feed data format is invalid"
-        case .noMorePages:
-            return "No more posts to load"
+        return switch self {
+        case let .fileNotFound(filename): "Could not find feed data file: \(filename)"
+        case let .decodingFailed(error): "Failed to decode feed data: \(error.localizedDescription)"
+        case .networkError(let error): "Network error: \(error.localizedDescription)"
+        case .invalidData: "The feed data format is invalid"
+        case .noMorePages: "No more posts to load"
         }
     }
 }
