@@ -54,7 +54,7 @@ struct RecipeFeedView: View {
         ScrollView {
             LazyVStack(spacing: 16) {
                 ForEach(viewModel.posts) { post in
-                    FeedPostCard(
+                    FeedPostCardView(
                         post: post,
                         onAuthorTapped: {
                             viewModel.navigateToAuthorProfile(for: $0)

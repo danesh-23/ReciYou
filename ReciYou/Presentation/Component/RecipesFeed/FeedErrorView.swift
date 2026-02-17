@@ -36,3 +36,7 @@ struct FeedErrorView: View {
         .background(Color(.systemGroupedBackground))
     }
 }
+
+#Preview {
+    FeedErrorView(message: "Sorry, we can't access the internet.", retryAction: {})
+}

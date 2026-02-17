@@ -56,3 +56,7 @@ struct RecipeChipView: View {
         )
     }
 }
+
+#Preview {
+    RecipeChipView(recipe: .mockVegan)
+}

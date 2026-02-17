@@ -174,15 +174,6 @@ struct RecipesListView: View {
     )
 }
 
-#Preview("Loading State") {
-    RecipesListView(
-        viewModel: {
-            let vm = RecipeListViewModel(repository: MockRecipesListRepository(), navigationService: MockNavigationService())
-            return vm
-        }()
-    )
-}
-
 #Preview("Empty State") {
     RecipesListView(
         viewModel: {

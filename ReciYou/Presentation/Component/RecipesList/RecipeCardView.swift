@@ -77,3 +77,7 @@ struct RecipeCardView: View {
         }
     }
 }
+
+#Preview {
+    RecipeCardView(recipe: .mock)
+}
