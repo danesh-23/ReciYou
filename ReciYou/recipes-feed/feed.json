@@ -118,5 +118,485 @@
     "comment_count": 55,
     "is_liked": true,
     "tags": ["dessert", "chocolate", "datenight"]
+  },
+  {
+    "id": "post-006",
+    "author": {
+      "id": "user-005",
+      "display_name": "Aiko Tanaka",
+      "avatar_url": "https://i.pravatar.cc/150?img=25",
+      "is_verified": true
+    },
+    "recipe": {
+      "id": "recipe-006",
+      "title": "Tonkotsu Ramen",
+      "thumbnail_url": "https://images.unsplash.com/photo-1569050467447-ce54b3bbc37d?w=400",
+      "total_time": 240,
+      "difficulty": "hard",
+      "dietary_attributes": []
+    },
+    "caption": "Four hours of simmering pork bones is absolutely worth it 🍜 The broth is everything.",
+    "image_url": "https://images.unsplash.com/photo-1569050467447-ce54b3bbc37d?w=800",
+    "posted_at": "2026-02-15T13:00:00Z",
+    "likes": 521,
+    "comment_count": 87,
+    "is_liked": false,
+    "tags": ["ramen", "japanese", "weekend"]
+  },
+  {
+    "id": "post-007",
+    "author": {
+      "id": "user-006",
+      "display_name": "Lucas Oliveira",
+      "avatar_url": "https://i.pravatar.cc/150?img=53",
+      "is_verified": false
+    },
+    "recipe": {
+      "id": "recipe-007",
+      "title": "Açaí Bowl",
+      "thumbnail_url": "https://images.unsplash.com/photo-1590301157890-4810ed352733?w=400",
+      "total_time": 10,
+      "difficulty": "easy",
+      "dietary_attributes": ["vegan", "glutenFree"]
+    },
+    "caption": "Morning ritual 🫐 Nothing beats this after a run. Fresh granola makes all the difference.",
+    "image_url": "https://images.unsplash.com/photo-1590301157890-4810ed352733?w=800",
+    "posted_at": "2026-02-15T07:45:00Z",
+    "likes": 194,
+    "comment_count": 23,
+    "is_liked": true,
+    "tags": ["breakfast", "vegan", "smoothiebowl"]
+  },
+  {
+    "id": "post-008",
+    "author": {
+      "id": "user-001",
+      "display_name": "Sarah Chen",
+      "avatar_url": "https://i.pravatar.cc/150?img=47",
+      "is_verified": false
+    },
+    "recipe": {
+      "id": "recipe-008",
+      "title": "Shakshuka",
+      "thumbnail_url": "https://images.unsplash.com/photo-1590412200988-a436970781fa?w=400",
+      "total_time": 30,
+      "difficulty": "easy",
+      "dietary_attributes": ["vegetarian", "glutenFree"]
+    },
+    "caption": "One pan brunch that feeds four 🍳 My guests always ask for the recipe.",
+    "image_url": "https://images.unsplash.com/photo-1590412200988-a436970781fa?w=800",
+    "posted_at": "2026-02-14T10:00:00Z",
+    "likes": 276,
+    "comment_count": 34,
+    "is_liked": false,
+    "tags": ["brunch", "eggs", "onepan"]
+  },
+  {
+    "id": "post-009",
+    "author": {
+      "id": "user-007",
+      "display_name": "Emma Wilson",
+      "avatar_url": "https://i.pravatar.cc/150?img=44",
+      "is_verified": false
+    },
+    "recipe": {
+      "id": "recipe-009",
+      "title": "Sourdough Focaccia",
+      "thumbnail_url": "https://images.unsplash.com/photo-1586444248902-2f64eddc13df?w=400",
+      "total_time": 180,
+      "difficulty": "medium",
+      "dietary_attributes": ["vegan"]
+    },
+    "caption": "The dimples are everything 🫓 My starter is three years old and finally making bread this good.",
+    "image_url": "https://images.unsplash.com/photo-1586444248902-2f64eddc13df?w=800",
+    "posted_at": "2026-02-14T09:00:00Z",
+    "likes": 402,
+    "comment_count": 61,
+    "is_liked": true,
+    "tags": ["bread", "sourdough", "baking"]
+  },
+  {
+    "id": "post-010",
+    "author": {
+      "id": "user-003",
+      "display_name": "Priya Sharma",
+      "avatar_url": "https://i.pravatar.cc/150?img=32",
+      "is_verified": false
+    },
+    "recipe": {
+      "id": "recipe-010",
+      "title": "Mango Lassi",
+      "thumbnail_url": "https://images.unsplash.com/photo-1553361371-9b22f78e8b1d?w=400",
+      "total_time": 5,
+      "difficulty": "easy",
+      "dietary_attributes": ["vegetarian", "glutenFree"]
+    },
+    "caption": "Summer in a glass 🥭 Alphonso mangoes are the only way to go, don't compromise!",
+    "image_url": "https://images.unsplash.com/photo-1553361371-9b22f78e8b1d?w=800",
+    "posted_at": "2026-02-13T14:30:00Z",
+    "likes": 158,
+    "comment_count": 19,
+    "is_liked": false,
+    "tags": ["drinks", "indian", "summer"]
+  },
+  {
+    "id": "post-011",
+    "author": {
+      "id": "user-008",
+      "display_name": "Hiro Nakamura",
+      "avatar_url": "https://i.pravatar.cc/150?img=60",
+      "is_verified": true
+    },
+    "recipe": {
+      "id": "recipe-011",
+      "title": "Gyoza from Scratch",
+      "thumbnail_url": "https://images.unsplash.com/photo-1496116218417-1a781b1c416c?w=400",
+      "total_time": 60,
+      "difficulty": "medium",
+      "dietary_attributes": []
+    },
+    "caption": "Pleating gyoza is a meditative practice 🥟 Made 60 of these on a Sunday afternoon.",
+    "image_url": "https://images.unsplash.com/photo-1496116218417-1a781b1c416c?w=800",
+    "posted_at": "2026-02-13T12:00:00Z",
+    "likes": 389,
+    "comment_count": 48,
+    "is_liked": true,
+    "tags": ["japanese", "dumplings", "weekend"]
+  },
+  {
+    "id": "post-012",
+    "author": {
+      "id": "user-009",
+      "display_name": "Fatima Al-Rashid",
+      "avatar_url": "https://i.pravatar.cc/150?img=36",
+      "is_verified": false
+    },
+    "recipe": {
+      "id": "recipe-012",
+      "title": "Lamb Kofta with Tzatziki",
+      "thumbnail_url": "https://images.unsplash.com/photo-1541518763669-27fef04b14ea?w=400",
+      "total_time": 40,
+      "difficulty": "medium",
+      "dietary_attributes": ["glutenFree"]
+    },
+    "caption": "Grill season is year-round when you love food this much 🔥 Serve with warm flatbread.",
+    "image_url": "https://images.unsplash.com/photo-1541518763669-27fef04b14ea?w=800",
+    "posted_at": "2026-02-12T19:30:00Z",
+    "likes": 211,
+    "comment_count": 27,
+    "is_liked": false,
+    "tags": ["middleeastern", "grilling", "lamb"]
+  },
+  {
+    "id": "post-013",
+    "author": {
+      "id": "user-007",
+      "display_name": "Emma Wilson",
+      "avatar_url": "https://i.pravatar.cc/150?img=44",
+      "is_verified": false
+    },
+    "recipe": {
+      "id": "recipe-013",
+      "title": "Lemon Tart",
+      "thumbnail_url": "https://images.unsplash.com/photo-1519915028121-7d3463d20b13?w=400",
+      "total_time": 90,
+      "difficulty": "hard",
+      "dietary_attributes": ["vegetarian"]
+    },
+    "caption": "Glossy, tart, perfect 🍋 The curd needs constant stirring but the result is worth every second.",
+    "image_url": "https://images.unsplash.com/photo-1519915028121-7d3463d20b13?w=800",
+    "posted_at": "2026-02-12T16:00:00Z",
+    "likes": 334,
+    "comment_count": 44,
+    "is_liked": true,
+    "tags": ["baking", "dessert", "french"]
+  },
+  {
+    "id": "post-014",
+    "author": {
+      "id": "user-004",
+      "display_name": "James Park",
+      "avatar_url": "https://i.pravatar.cc/150?img=68",
+      "is_verified": false
+    },
+    "recipe": {
+      "id": "recipe-014",
+      "title": "Korean Fried Chicken",
+      "thumbnail_url": "https://images.unsplash.com/photo-1527477396000-e27163b481c2?w=400",
+      "total_time": 50,
+      "difficulty": "medium",
+      "dietary_attributes": []
+    },
+    "caption": "Double fry method is non-negotiable 🍗 Crunchiest chicken I've ever made at home.",
+    "image_url": "https://images.unsplash.com/photo-1527477396000-e27163b481c2?w=800",
+    "posted_at": "2026-02-11T20:00:00Z",
+    "likes": 456,
+    "comment_count": 72,
+    "is_liked": false,
+    "tags": ["korean", "chicken", "friedfood"]
+  },
+  {
+    "id": "post-015",
+    "author": {
+      "id": "user-006",
+      "display_name": "Lucas Oliveira",
+      "avatar_url": "https://i.pravatar.cc/150?img=53",
+      "is_verified": false
+    },
+    "recipe": {
+      "id": "recipe-015",
+      "title": "Pão de Queijo",
+      "thumbnail_url": "https://images.unsplash.com/photo-1598214886806-c87b84b7078b?w=400",
+      "total_time": 35,
+      "difficulty": "easy",
+      "dietary_attributes": ["vegetarian", "glutenFree"]
+    },
+    "caption": "Brazilian cheese bread that disappears in minutes 🧀 My grandma's recipe, finally written down!",
+    "image_url": "https://images.unsplash.com/photo-1598214886806-c87b84b7078b?w=800",
+    "posted_at": "2026-02-11T15:30:00Z",
+    "likes": 178,
+    "comment_count": 31,
+    "is_liked": true,
+    "tags": ["brazilian", "bread", "glutenfree"]
+  },
+  {
+    "id": "post-016",
+    "author": {
+      "id": "user-002",
+      "display_name": "Chef Marco Rossi",
+      "avatar_url": "https://i.pravatar.cc/150?img=12",
+      "is_verified": true
+    },
+    "recipe": {
+      "id": "recipe-016",
+      "title": "Risotto al Tartufo",
+      "thumbnail_url": "https://images.unsplash.com/photo-1476124369491-e7addf5db371?w=400",
+      "total_time": 40,
+      "difficulty": "hard",
+      "dietary_attributes": ["vegetarian"]
+    },
+    "caption": "Restaurant quality at home is possible 🖤 Black truffle is the only luxury I allow myself.",
+    "image_url": "https://images.unsplash.com/photo-1476124369491-e7addf5db371?w=800",
+    "posted_at": "2026-02-10T21:00:00Z",
+    "likes": 612,
+    "comment_count": 93,
+    "is_liked": false,
+    "tags": ["italian", "risotto", "truffle"]
+  },
+  {
+    "id": "post-017",
+    "author": {
+      "id": "user-010",
+      "display_name": "Maya Johnson",
+      "avatar_url": "https://i.pravatar.cc/150?img=29",
+      "is_verified": false
+    },
+    "recipe": {
+      "id": "recipe-017",
+      "title": "Jerk Chicken with Rice and Peas",
+      "thumbnail_url": "https://images.unsplash.com/photo-1632778149955-e80f8ceca2e8?w=400",
+      "total_time": 55,
+      "difficulty": "medium",
+      "dietary_attributes": ["glutenFree"]
+    },
+    "caption": "Brought a piece of Jamaica to Melbourne tonight 🌶️ Scotch bonnets are not optional.",
+    "image_url": "https://images.unsplash.com/photo-1632778149955-e80f8ceca2e8?w=800",
+    "posted_at": "2026-02-10T18:30:00Z",
+    "likes": 287,
+    "comment_count": 39,
+    "is_liked": true,
+    "tags": ["jamaican", "chicken", "spicy"]
+  },
+  {
+    "id": "post-018",
+    "author": {
+      "id": "user-009",
+      "display_name": "Fatima Al-Rashid",
+      "avatar_url": "https://i.pravatar.cc/150?img=36",
+      "is_verified": false
+    },
+    "recipe": {
+      "id": "recipe-018",
+      "title": "Baklava",
+      "thumbnail_url": "https://images.unsplash.com/photo-1519676867240-f03562e64548?w=400",
+      "total_time": 75,
+      "difficulty": "medium",
+      "dietary_attributes": ["vegetarian"]
+    },
+    "caption": "Made 60 pieces for Eid and every single one was gone by sunset 🍯",
+    "image_url": "https://images.unsplash.com/photo-1519676867240-f03562e64548?w=800",
+    "posted_at": "2026-02-09T14:00:00Z",
+    "likes": 499,
+    "comment_count": 68,
+    "is_liked": false,
+    "tags": ["middleeastern", "dessert", "baking"]
+  },
+  {
+    "id": "post-019",
+    "author": {
+      "id": "user-005",
+      "display_name": "Aiko Tanaka",
+      "avatar_url": "https://i.pravatar.cc/150?img=25",
+      "is_verified": true
+    },
+    "recipe": {
+      "id": "recipe-019",
+      "title": "Matcha Tiramisu",
+      "thumbnail_url": "https://images.unsplash.com/photo-1582716401301-b2407dc7563d?w=400",
+      "total_time": 30,
+      "difficulty": "medium",
+      "dietary_attributes": ["vegetarian"]
+    },
+    "caption": "East meets West in the best possible way 🍵 The bitterness of matcha cuts through the mascarpone perfectly.",
+    "image_url": "https://images.unsplash.com/photo-1582716401301-b2407dc7563d?w=800",
+    "posted_at": "2026-02-09T11:00:00Z",
+    "likes": 543,
+    "comment_count": 81,
+    "is_liked": true,
+    "tags": ["fusion", "dessert", "matcha"]
+  },
+  {
+    "id": "post-020",
+    "author": {
+      "id": "user-010",
+      "display_name": "Maya Johnson",
+      "avatar_url": "https://i.pravatar.cc/150?img=29",
+      "is_verified": false
+    },
+    "recipe": {
+      "id": "recipe-020",
+      "title": "Sweet Potato Black Bean Tacos",
+      "thumbnail_url": "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=400",
+      "total_time": 25,
+      "difficulty": "easy",
+      "dietary_attributes": ["vegan", "glutenFree"]
+    },
+    "caption": "Meatless Monday that actually hits 🌮 Chipotle lime crema is the secret weapon.",
+    "image_url": "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=800",
+    "posted_at": "2026-02-08T19:00:00Z",
+    "likes": 163,
+    "comment_count": 22,
+    "is_liked": false,
+    "tags": ["vegan", "tacos", "meatlessmonday"]
+  },
+  {
+    "id": "post-021",
+    "author": {
+      "id": "user-008",
+      "display_name": "Hiro Nakamura",
+      "avatar_url": "https://i.pravatar.cc/150?img=60",
+      "is_verified": true
+    },
+    "recipe": {
+      "id": "recipe-021",
+      "title": "Okonomiyaki",
+      "thumbnail_url": "https://images.unsplash.com/photo-1553621042-f6e147245754?w=400",
+      "total_time": 30,
+      "difficulty": "medium",
+      "dietary_attributes": []
+    },
+    "caption": "Japanese savoury pancake and I'm obsessed 🥬 Okonomi means 'what you like' - the perfect recipe.",
+    "image_url": "https://images.unsplash.com/photo-1553621042-f6e147245754?w=800",
+    "posted_at": "2026-02-08T12:30:00Z",
+    "likes": 371,
+    "comment_count": 53,
+    "is_liked": true,
+    "tags": ["japanese", "pancake", "streetfood"]
+  },
+  {
+    "id": "post-022",
+    "author": {
+      "id": "user-003",
+      "display_name": "Priya Sharma",
+      "avatar_url": "https://i.pravatar.cc/150?img=32",
+      "is_verified": false
+    },
+    "recipe": {
+      "id": "recipe-022",
+      "title": "Saag Paneer",
+      "thumbnail_url": "https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=400",
+      "total_time": 40,
+      "difficulty": "medium",
+      "dietary_attributes": ["vegetarian", "glutenFree"]
+    },
+    "caption": "Spinach never tasted this luxurious 🌿 The secret is the cream right at the end.",
+    "image_url": "https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=800",
+    "posted_at": "2026-02-07T18:00:00Z",
+    "likes": 244,
+    "comment_count": 36,
+    "is_liked": false,
+    "tags": ["indian", "vegetarian", "curry"]
+  },
+  {
+    "id": "post-023",
+    "author": {
+      "id": "user-001",
+      "display_name": "Sarah Chen",
+      "avatar_url": "https://i.pravatar.cc/150?img=47",
+      "is_verified": false
+    },
+    "recipe": {
+      "id": "recipe-023",
+      "title": "Dim Sum Har Gow",
+      "thumbnail_url": "https://images.unsplash.com/photo-1563245372-f21724e3856d?w=400",
+      "total_time": 90,
+      "difficulty": "hard",
+      "dietary_attributes": []
+    },
+    "caption": "The translucent wrappers took me three tries to nail 🫖 Yum cha at home hits different.",
+    "image_url": "https://images.unsplash.com/photo-1563245372-f21724e3856d?w=800",
+    "posted_at": "2026-02-07T11:00:00Z",
+    "likes": 418,
+    "comment_count": 59,
+    "is_liked": true,
+    "tags": ["dimsum", "chinese", "weekend"]
+  },
+  {
+    "id": "post-024",
+    "author": {
+      "id": "user-006",
+      "display_name": "Lucas Oliveira",
+      "avatar_url": "https://i.pravatar.cc/150?img=53",
+      "is_verified": false
+    },
+    "recipe": {
+      "id": "recipe-024",
+      "title": "Brigadeiro",
+      "thumbnail_url": "https://images.unsplash.com/photo-1548365328-8c6db3220e4d?w=400",
+      "total_time": 20,
+      "difficulty": "easy",
+      "dietary_attributes": ["vegetarian"]
+    },
+    "caption": "Brazil's greatest contribution to dessert 🍫 Three ingredients, infinite joy.",
+    "image_url": "https://images.unsplash.com/photo-1548365328-8c6db3220e4d?w=800",
+    "posted_at": "2026-02-06T16:00:00Z",
+    "likes": 297,
+    "comment_count": 41,
+    "is_liked": false,
+    "tags": ["brazilian", "dessert", "chocolate"]
+  },
+  {
+    "id": "post-025",
+    "author": {
+      "id": "user-002",
+      "display_name": "Chef Marco Rossi",
+      "avatar_url": "https://i.pravatar.cc/150?img=12",
+      "is_verified": true
+    },
+    "recipe": {
+      "id": "recipe-025",
+      "title": "Pappardelle with Wild Boar Ragù",
+      "thumbnail_url": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=400",
+      "total_time": 180,
+      "difficulty": "hard",
+      "dietary_attributes": []
+    },
+    "caption": "Winter Sunday cooking. This ragù simmered for three hours and the whole apartment smelled incredible 🐗",
+    "image_url": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=800",
+    "posted_at": "2026-02-06T13:00:00Z",
+    "likes": 734,
+    "comment_count": 112,
+    "is_liked": true,
+    "tags": ["italian", "pasta", "slowcook"]
   }
 ]

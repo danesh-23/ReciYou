@@ -97,12 +97,16 @@ final class RecipeFeedCoordinator: NSObject, Coordinator {
     }
 
     func showAuthorProfile(author: FeedAuthor) {
-        // TODO: Push author profile view
-    }
+        let detailView = Text("Author Profile View").font(.title).padding(16)
+
+        let hostingController = UIHostingController(rootView: detailView)
+        navigationController.pushViewController(hostingController, animated: true)    }
 
     func showRecipeFromFeed(recipe: FeedRecipeSummary) {
-        // TODO: Push recipe detail - could reuse RecipeListCoordinator's detail screen
-    }
+        let detailView = Text("Feed Recipe Summary").font(.title).padding(16)
+
+        let hostingController = UIHostingController(rootView: detailView)
+        navigationController.pushViewController(hostingController, animated: true)    }
 
     // MARK: Private
 

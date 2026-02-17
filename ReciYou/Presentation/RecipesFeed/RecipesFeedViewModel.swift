@@ -185,7 +185,7 @@ final class RecipeFeedViewModel {
         }
     }
 
-    /// Threshold: trigger load when the post is in the last 5 items
+    /// Threshold: trigger load when the post is in the last 3 items
     private func isNearEnd(post: FeedPost, lastPost: FeedPost) -> Bool {
         guard let currentIndex = posts.firstIndex(where: { $0.id == post.id }),
               let lastIndex = posts.firstIndex(where: { $0.id == lastPost.id })
@@ -193,6 +193,6 @@ final class RecipeFeedViewModel {
             return false
         }
 
-        return lastIndex - currentIndex <= 5
+        return lastIndex - currentIndex <= 3
     }
 }

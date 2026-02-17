@@ -93,7 +93,6 @@ final class RecipeListViewModel {
 
         do {
             let recipes = try await repository.fetchRecipes()
-            print("RECIPES \(recipes)")
             allRecipes = recipes
             state = .loaded(recipes)
         } catch {
